@@ -1,1 +1,1 @@
-- Main scholion 21: the lemma is weird
+- Main scholion 21: the lemma is weird; appears to contain gloss
