@@ -1,3 +1,3 @@
 - Main scholion 21: the lemma is weird; appears to contain gloss
 - Interlinear Scholion 18 and 19: identical glosses with a variation in the spelling of Ares
-- Main scholion 22.49 is lemma-less
+- Main scholion 22.49 is lemma-less; interesting note on an alternate narrative for this section.
