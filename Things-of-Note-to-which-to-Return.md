@@ -1,3 +1,7 @@
 - Main scholion 21: the lemma is weird; appears to contain gloss
 - Interlinear Scholion 18 and 19: identical glosses with a variation in the spelling of Ares
 - Main scholion 22.49 is lemma-less; interesting note on an alternate narrative for this section.
+- Interior scholion 22.22: bifurcated by fishtail from previous scholion.
+- Main scholion 22.68: η - ι double dot correction/deletion; cf. main scholion 24.30.
+- Iliad line 22.316: Line is added later in Main scholion zone with main scholion hand; its placement in the text is indicated with an alpha-beta. It is marked as being of doubtful origin by a hook symbol to the left of the line.
+- Hook on line 22.316 ^^
