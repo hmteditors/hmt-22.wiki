@@ -1,1 +1,1 @@
-- 
+- how do "anti" interlinear scholia correspond spatially to the words on which they comment? see interlinear scholion 40
