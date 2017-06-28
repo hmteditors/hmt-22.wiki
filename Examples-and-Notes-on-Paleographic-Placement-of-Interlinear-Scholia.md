@@ -17,3 +17,7 @@ Interlinear Scholion 22.18
 Image URN: urn:cite2:hmt:vaimg.2017a:VA284VN_0786@0.5,0.6479,0.05,0.012
 Folio URN: urn:cite2:hmt:msA.2017a:284v
 
+Interlinear Scholion 22.39
+Image URN: urn:cite2:hmt:vaimg.2017a:VA289RN_0459@0.3475,0.6393,0.1776,0.01480
+Folio URN: urn:cite2:hmt:msA.2017a:289r
+
